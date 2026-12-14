@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Smilecare | Dental Clinic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- TOP BAR -->
+    <div class="topbar">
+      <div class="container topbar__inner">
+        <span>6935 Todds Lane, San Antonio, TX 98336</span>
+        <span>Opening time: 09:00 am to 06:00 pm</span>
+      </div>
+    </div>
+
+    <!-- HEADER: floating white pill (mobile menu = CSS-only checkbox) -->
+    <header class="header">
+      <div class="container header__pill">
+        <a href="#home" class="logo"
+          ><span class="logo__icon">&#10010;</span>Smile<b>care</b></a
+        >
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+        <label for="menu-toggle" class="burger" aria-label="Open menu"
+          ><span></span><span></span><span></span
+        ></label>
+        <nav class="nav">
+          <a href="#home" class="active">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#team">Team</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
+          <a href="#contact" class="btn nav__cta"
+            >Make Appointment <i>&rarr;</i></a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <img class="hero__bg" src="images/hero.webp" alt="" />
+      <div class="container hero__content">
+        <span class="eyebrow">Experience dental care</span>
+        <h1>Dental Care For <br />Healthy Smiles.</h1>
+        <p>
+          Stay ahead with regular checks, early risk alerts and healthy steps
+          for lifelong wellness. Gentle, advanced dental treatments designed for
+          comfort, precision and long-lasting oral health.
+        </p>
+        <div class="hero__row">
+          <a href="#contact" class="btn">Make Appointment <i>&rarr;</i></a>
+          <div class="rating">
+            <div class="avatars">
+              <span><img src="images/cl1.webp" /> </span>
+              <span><img src="images/cl2.webp" /> </span>
+              <span><img src="images/cl3.webp" /> </span>
+            </div>
+            <div>
+              <strong>4.9/5 &#9733;</strong
+              ><small>More than 2000 reviews</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__img">
+          <img src="images/about-1.webp" alt="Dentist at work" />
+          <div class="years">
+            <strong>25</strong><span>Years of experience</span>
+          </div>
+        </div>
+        <div>
+          <span class="eyebrow eyebrow--dark">About our dental clinic</span>
+          <h2>Exceptional Dental Care For A Healthier, More Confident Smile</h2>
+          <p>
+            Our experienced dental team is dedicated to providing high-quality,
+            personalized care in a comfortable and welcoming environment. From
+            routine checkups to cosmetic dentistry, we offer comprehensive
+            solutions for patients of all ages.
+          </p>
+          <p>
+            We believe every patient deserves personalized attention and
+            professional dental care tailored to their needs. Our mission is to
+            protect your oral health, restore function and help you smile with
+            confidence.
+          </p>
+          <div class="about__row">
+            <a href="#services" class="btn">More About Us <i>&rarr;</i></a>
+            <div class="doc">
+              <span class="avatar">
+                <img src="images/cl2.webp" />
+              </span>
+              <div>
+                <strong>Dr. Joanna Wilson</strong
+                ><small>Lead dental specialist</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="heading">
+          <span class="eyebrow eyebrow--dark">Our services</span>
+          <h2>Best Dental Service For You</h2>
+        </div>
+        <div class="svc__grid">
+          <article class="svc">
+            <h3>Cosmetic Dentistry</h3>
+            <p>
+              Routine checkups, cleanings and preventive care to maintain
+              long-term oral health.
+            </p>
+            <img src="images/service-1.webp" alt="" />
+          </article>
+          <article class="svc">
+            <h3>Pediatric Dentistry</h3>
+            <p>
+              Gentle, friendly care that helps children build healthy habits
+              from the very first visit.
+            </p>
+            <img src="images/service-2.webp" alt="" />
+          </article>
+          <article class="svc">
+            <h3>General Dentistry</h3>
+            <p>
+              Fillings, extractions and everyday treatments to keep your teeth
+              strong and healthy.
+            </p>
+            <img src="images/service-3.webp" alt="" />
+          </article>
+        </div>
+        <p class="svc__note">
+          Click any of the services to learn more.
+          <a href="#">View all services</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- TRUST STRIP -->
+    <section class="trust">
+      <div class="container trust__row">
+        <span> <img src="images/hospital-1.webp" alt="" /></span>
+        <span> <img src="images/hospital-2.webp" alt="" /></span>
+        <span> <img src="images/hospital-3.webp" alt="" /></span>
+        <span> <img src="images/hospital-4.webp" alt="" /></span>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="section why">
+      <div class="container">
+        <div class="heading">
+          <span class="eyebrow eyebrow--dark">Why choose us</span>
+          <h2>Professional And Personalized Dental Excellence</h2>
+        </div>
+        <div class="why__grid">
+          <ul class="why__tabs">
+            <li class="on">Dental Checkup</li>
+            <li>Root Canal</li>
+            <li>Dental Cleaning</li>
+            <li>Dental Implants</li>
+          </ul>
+          <div class="why__panel">
+            <img src="images/choose-1.webp" alt="Dental checkup" />
+            <div>
+              <h3>Dental Checkup</h3>
+              <p>
+                Regular checkups find problems early, when treatment is simpler,
+                faster and more comfortable.
+              </p>
+              <ul class="ticks">
+                <li>Routine and medical care monitors</li>
+                <li>We offer reasonable pricing health care</li>
+                <li>Building a healthy medical environment</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR WORK (dark) -->
+    <section class="section work">
+      <div class="container">
+        <div class="work__head">
+          <h2>Transforming Smiles With Precision &amp; Care</h2>
+          <p>
+            We are committed to being the region's premier healthcare network by
+            providing patient-centered care that inspires clinical and service
+            excellence.
+          </p>
+        </div>
+        <div class="work__grid">
+          <article class="case">
+            <img src="images/work-1.webp" alt="" />
+            <div>
+              <small>Healthy smile</small>
+              <h3>Protection Gum Treatment</h3>
+              <p>Pain-free treatment to save infected teeth.</p>
+              <a href="#" class="btn btn--sm">View Details <i>&rarr;</i></a>
+            </div>
+          </article>
+          <article class="case">
+            <img src="images/work-1.webp" alt="" />
+            <div>
+              <small>Healthy smile</small>
+              <h3>Teeth Whitening</h3>
+              <p>Safe, lasting results for a brighter smile.</p>
+              <a href="#" class="btn btn--sm">View Details <i>&rarr;</i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BAND -->
+    <section class="band">
+      <div class="container band__inner">
+        <h2>We Can Help You Maintain A Radiant Smile.</h2>
+        <a href="#contact" class="btn btn--light"
+          >Make Appointment <i>&rarr;</i></a
+        >
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section process">
+      <div class="container">
+        <div class="heading">
+          <span class="eyebrow eyebrow--dark">Simple process</span>
+          <h2>Empowering You On The Journey To Dentistry.</h2>
+        </div>
+        <div class="process__grid">
+          <article>
+            <img class="process-icon" src="images/prc1.webp" alt="" />
+            <span class="num">01</span>
+            <h3>Book An Appointment</h3>
+            <p>
+              Schedule your visit easily online or by phone at a time that suits
+              you.
+            </p>
+          </article>
+          <article>
+            <img class="process-icon" src="images/prc2.webp" alt="" />
+            <span class="num">02</span>
+            <h3>Consultation &amp; Diagnosis</h3>
+            <p>We examine, explain and agree a clear plan with you.</p>
+          </article>
+          <article>
+            <img class="process-icon" src="images/prc3.webp" alt="" />
+            <span class="num">03</span>
+            <h3>Personalized Treatment</h3>
+            <p>Gentle care tailored to your needs and comfort.</p>
+          </article>
+          <article>
+            <img class="process-icon" src="images/prc4.webp" alt="" />
+            <span class="num">04</span>
+            <h3>Ongoing Care &amp; Follow-Up</h3>
+            <p>Regular check-ins to keep your smile healthy for life.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="section team" id="team">
+      <div class="container">
+        <div class="heading">
+          <span class="eyebrow eyebrow--dark">Meet our team</span>
+          <h2>Our Dental Specialists</h2>
+        </div>
+        <div class="team__grid">
+          <article class="doctor">
+            <div><img src="images/team-1.webp" alt="" /></div>
+            <h3>Dr. Abraham Smith</h3>
+            <small>Dental surgeon</small>
+          </article>
+          <article class="doctor">
+            <div><img src="images/team-2.webp" alt="" /></div>
+            <h3>Dr. Jensia May</h3>
+            <small>Orthodontist</small>
+          </article>
+          <article class="doctor">
+            <div><img src="images/team-3.webp" alt="" /></div>
+            <h3>Dr. Sarah Lee</h3>
+            <small>Pediatric dentist</small>
+          </article>
+          <article class="doctor">
+            <div><img src="images/team-4.webp" alt="" /></div>
+            <h3>Dr. John Doe</h3>
+            <small>Dental surgeon</small>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="container faq__grid">
+        <div>
+          <span class="eyebrow eyebrow--dark">Need help with your care?</span>
+          <h2>Common Questions From Patients</h2>
+          <details open>
+            <summary>How often should I visit the dentist?</summary>
+            <p>
+              Most patients should visit every six months. We will recommend a
+              schedule that suits you.
+            </p>
+          </details>
+          <details>
+            <summary>Is dental treatment painful?</summary>
+            <p>
+              Modern techniques and local anesthesia keep treatment comfortable.
+            </p>
+          </details>
+          <details>
+            <summary>Do you accept emergency dental cases?</summary>
+            <p>Yes. Call us and we will see you as soon as possible.</p>
+          </details>
+          <details>
+            <summary>Are your treatments safe for children?</summary>
+            <p>
+              Absolutely. Our pediatric team specializes in gentle care for
+              kids.
+            </p>
+          </details>
+        </div>
+        <div class="faq__img">
+          <img src="images/faq-img.webp" alt="Our clinic" />
+          <div class="faq__call">
+            <small>Need any help?</small><strong>+01 525 568 4585</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section reviews">
+      <div class="container">
+        <div class="heading">
+          <span class="eyebrow eyebrow--dark">Testimonials</span>
+          <h2>What Our Patients Say</h2>
+        </div>
+        <div class="reviews__grid">
+          <article class="review">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>
+              "Very professional and made me feel comfortable throughout the
+              treatment. Highly recommended!"
+            </p>
+            <div class="client-profile">
+              <img
+                class="client-avatar"
+                src="images/cl1.webp"
+                alt="Maria Smith"
+              />
+              <div class="client-info">
+                <strong>Maria Smith</strong>
+                <span>CEO, Abstrct Inc</span>
+              </div>
+              <img class="quote-icon" src="images/qoute-right.webp" alt="" />
+            </div>
+          </article>
+          <article class="review">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>
+              "I had a wonderful experience at this clinic. The staff were
+              welcoming and I'm very happy with the results."
+            </p>
+            <div class="client-profile">
+              <img
+                class="client-avatar"
+                src="images/cl1.webp"
+                alt="Maria Smith"
+              />
+              <div class="client-info">
+                <strong>Rafael Nadal</strong>
+                <span>CEO, Abstrct Inc</span>
+              </div>
+              <img class="quote-icon" src="images/qoute-right.webp" alt="" />
+            </div>
+          </article>
+          <article class="review">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>
+              "Excellent service from start to finish. The dentist was caring
+              and explained everything clearly."
+            </p>
+            <div class="client-profile">
+              <img
+                class="client-avatar"
+                src="images/cl2.webp"
+                alt="Maria Smith"
+              />
+              <div class="client-info">
+                <strong>Joan Doe</strong>
+                <span>CEO, Abstrct Inc</span>
+              </div>
+              <img class="quote-icon" src="images/qoute-right.webp" alt="" />
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG -->
+    <section class="section blog">
+      <div class="container">
+        <div class="heading">
+          <span class="eyebrow eyebrow--dark">News &amp; blog</span>
+          <h2>Insights From Our Blog.</h2>
+        </div>
+        <div class="blog__grid">
+          <article class="post">
+            <img src="images/blog-1.webp" alt="" />
+            <div>
+              <small>Health &middot; January 2027</small>
+              <h3>The Oral Health Benefits Of Chewing Gum</h3>
+              <a href="#">Read more &rarr;</a>
+            </div>
+          </article>
+          <article class="post">
+            <img src="images/blog-2.webp" alt="" />
+            <div>
+              <small>Dental &middot; January 2027</small>
+              <h3>What To Expect During Your First Visit To Our Clinic</h3>
+              <a href="#">Read more &rarr;</a>
+            </div>
+          </article>
+          <article class="post">
+            <img src="images/blog-3.webp" alt="" />
+            <div>
+              <small>Health &middot; January 2027</small>
+              <h3>Doctor-Approved Ways To Stay Healthy</h3>
+              <a href="#">Read more &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+      <div class="container footer__top">
+        <div>
+          <small>General enquiries</small><strong>info@smilecare.com</strong>
+        </div>
+        <div>
+          <small>Visit our clinic</small
+          ><strong>5th Street, 21st Floor, New York, USA</strong>
+        </div>
+        <div><small>Call us</small><strong>+01 525 568 4585</strong></div>
+      </div>
+      <div class="container footer__grid">
+        <div>
+          <a href="#home" class="logo"
+            ><span class="logo__icon">&#10010;</span>Smile<b>care</b></a
+          >
+          <p>
+            Experienced, compassionate care and advanced dental solutions for a
+            smile you love.
+          </p>
+          <p>
+            Weekdays 09:00 - 18:00<br />Saturday 08:00 - 14:00<br />Sunday:
+            closed
+          </p>
+        </div>
+        <div>
+          <h4>Our company</h4>
+          <ul>
+            <li><a href="#about">About us</a></li>
+            <li><a href="#team">Our team</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Our services</h4>
+          <ul>
+            <li><a href="#services">Cosmetic dentistry</a></li>
+            <li><a href="#services">General dentistry</a></li>
+            <li><a href="#services">Dental implants</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Newsletter</h4>
+          <form class="news" onsubmit="return false;">
+            <input type="email" placeholder="Enter your email" /><button
+              class="btn"
+              type="submit"
+            >
+              &rarr;
+            </button>
+          </form>
+        </div>
+      </div>
+      <p class="footer__copy">&copy; 2027 Smilecare. Demo design.</p>
+    </footer>
+  </body>
+</html>
